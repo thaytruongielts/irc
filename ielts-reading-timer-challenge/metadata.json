@@ -1,0 +1,5 @@
+{
+  "name": "IELTS Reading Timer Challenge",
+  "description": "A timed IELTS reading practice application that progressively reveals paragraphs and questions.",
+  "requestFramePermissions": []
+}
